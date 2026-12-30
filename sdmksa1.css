@@ -1,6 +1,6 @@
 :root {
     --main-color: #5b7571;
-        --badge-bg-color:var(--main-color);
+    --badge-bg-color: var(--main-color);
     --1: var(--main-color);
     --2: #f7da90;
     --3: #3e524f;
@@ -1061,11 +1061,13 @@ salla-slider[id^="details-slider"] .slide--one-fourth img {
 
 
 
-div[aria-label="نافذة البحث والتصفية"] ,.index-filter-wrapper.flex.items-center.sdm-filter-wrapper-ready {
+div[aria-label="نافذة البحث والتصفية"],
+.index-filter-wrapper.flex.items-center.sdm-filter-wrapper-ready {
     display: none;
 }
- #app salla-add-product-button button[product-id].s-button-primary {
-            --badge-bg-color:var(--main-color);
 
+#app salla-add-product-button button[product-id].s-button-primary,
+.product-block .badge {
+    --badge-bg-color: var(--main-color);
     background-color: var(--badge-bg-color, red);
 }
