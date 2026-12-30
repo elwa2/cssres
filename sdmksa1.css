@@ -1074,3 +1074,7 @@ div[aria-label="نافذة البحث والتصفية"],
 salla-apps-icons.s-apps-icons.hydrated {
     display: none;
 }
+
+salla-contacts.s-contacts.hydrated {
+    display: none;
+}
