@@ -236,20 +236,7 @@ body#app.btns-gradient .s-button-primary {
     border-width: 0 !important;
     color: var(--gradient-text-color) !important;
     fill: var(--gradient-text-color) !important;
-}
-/* 
-
-.dark .footer-is-dark .store-footer__inner {
-    background-color: #121f1c;
-}
-
-.index .s-block--photos-slider img {
-    width: 100% !important;
-    height: auto !important;
-    border-radius: 12px !important;
-}
-
-.store-footer__inner {
+}.store-footer__inner {
     --footer-bg-color: #ffffff;
     --footer-text-color: #f9f9f9;
     background: linear-gradient(90deg, transparent, var(--main-color), var(--main-text-color2));
@@ -263,6 +250,19 @@ body#app.btns-gradient .s-button-primary {
 .store-footer a img.main-logo.light-logo.h-auto.w-auto.max-w-full.object-contain {
     filter: invert(1) brightness(4.5);
 }
+/* 
+
+.dark .footer-is-dark .store-footer__inner {
+    background-color: #121f1c;
+}
+
+.index .s-block--photos-slider img {
+    width: 100% !important;
+    height: auto !important;
+    border-radius: 12px !important;
+}
+
+
 
 @media (min-width: 1024px) {
     .store-footer .footer-container {
