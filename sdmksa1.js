@@ -3185,3 +3185,148 @@
     applyFooterRedesign();
   });
 })();
+
+
+
+
+
+
+
+
+
+
+(() => {
+  const STYLE_ID = 'sdm-drawer-logo-style';
+
+  const CSS = `
+    body #mobile-menu.mm-spn--navbar.mm-spn--main::after {
+      opacity: 0 !important;
+      color: transparent !important;
+      pointer-events: none !important;
+    }
+
+    body #mobile-menu [data-sdm-drawer-logo="1"] {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--mm-spn-item-height, 50px);
+      z-index: 40;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding-inline: 3.5rem;
+      pointer-events: auto;
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+    }
+
+    body #mobile-menu.mm-spn--main [data-sdm-drawer-logo="1"] {
+      display: flex;
+    }
+
+    body #mobile-menu [data-sdm-drawer-logo="1"]:hover {
+      opacity: 0.85;
+    }
+
+    body #mobile-menu [data-sdm-drawer-logo="1"] img {
+      height: 34px;
+      max-height: 34px;
+      width: auto;
+      max-width: 130px;
+      object-fit: contain;
+    }
+
+    body #mobile-menu [data-sdm-drawer-logo-img="dark"] {
+      display: none;
+    }
+
+    html.dark body #mobile-menu [data-sdm-drawer-logo-img="light"] {
+      display: none;
+    }
+
+    html.dark body #mobile-menu [data-sdm-drawer-logo-img="dark"] {
+      display: block;
+    }
+
+    body #mobile-menu .close-mobile-menu {
+      z-index: 50 !important;
+      height: var(--mm-spn-item-height, 50px) !important;
+      line-height: var(--mm-spn-item-height, 50px) !important;
+    }
+  `;
+
+  function injectStyles() {
+    if (document.getElementById(STYLE_ID)) return;
+    const style = document.createElement('style');
+    style.id = STYLE_ID;
+    style.textContent = CSS;
+    document.head.appendChild(style);
+  }
+
+  function injectDrawerLogo() {
+    const menu = document.getElementById('mobile-menu');
+    if (!menu || menu.querySelector('[data-sdm-drawer-logo="1"]')) return;
+
+    const lightSource = document.querySelector('.navbar-brand img.light-logo, .footer_logo img.light-logo');
+    const darkSource = document.querySelector('.navbar-brand img.dm-logo, .footer_logo img.dm-logo');
+    const lightSrc = lightSource ? lightSource.getAttribute('src') : '';
+    const darkSrc = darkSource ? darkSource.getAttribute('src') : lightSrc;
+    if (!lightSrc && !darkSrc) return;
+
+    const brandAnchor = document.querySelector('.navbar-brand');
+    const homeHref = (brandAnchor && brandAnchor.getAttribute('href')) || '/';
+    const storeName =
+      (lightSource && lightSource.getAttribute('alt')) ||
+      (darkSource && darkSource.getAttribute('alt')) ||
+      '';
+
+    const logoLink = document.createElement('a');
+    logoLink.setAttribute('data-sdm-drawer-logo', '1');
+    logoLink.setAttribute('href', homeHref);
+    logoLink.setAttribute('data-spa-link', '');
+    if (storeName) logoLink.setAttribute('aria-label', storeName);
+
+    if (lightSrc) {
+      const imgLight = document.createElement('img');
+      imgLight.setAttribute('data-sdm-drawer-logo-img', 'light');
+      imgLight.setAttribute('src', lightSrc);
+      imgLight.setAttribute('alt', storeName);
+      imgLight.setAttribute('decoding', 'async');
+      logoLink.appendChild(imgLight);
+    }
+
+    if (darkSrc) {
+      const imgDark = document.createElement('img');
+      imgDark.setAttribute('data-sdm-drawer-logo-img', 'dark');
+      imgDark.setAttribute('src', darkSrc);
+      imgDark.setAttribute('alt', storeName);
+      imgDark.setAttribute('decoding', 'async');
+      logoLink.appendChild(imgDark);
+    }
+
+    menu.appendChild(logoLink);
+  }
+
+  function init() {
+    injectStyles();
+    injectDrawerLogo();
+    const drawer = document.querySelector('.mm-ocd') || document.body;
+    if (!drawer || drawer.__sdmDrawerLogoObserver) return;
+    const observer = new MutationObserver(() => {
+      injectDrawerLogo();
+    });
+    observer.observe(drawer, { childList: true, subtree: true });
+    drawer.__sdmDrawerLogoObserver = observer;
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init, { once: true });
+  } else {
+    init();
+  }
+  window.addEventListener('twilight::initiated', () => {
+    injectStyles();
+    injectDrawerLogo();
+  });
+})();
