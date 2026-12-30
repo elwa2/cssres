@@ -1,5 +1,6 @@
 :root {
     --main-color: #5b7571;
+        --badge-bg-color:var(--main-color);
     --1: var(--main-color);
     --2: #f7da90;
     --3: #3e524f;
