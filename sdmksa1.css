@@ -1565,3 +1565,13 @@ html.dark body #app header.store-header #mainnav .aali-header-cart-cls .s-cart-s
     height: 19px !important;
   }
 }
+
+
+
+#app .mobile-nav {
+    border-top-left-radius: var(--radius,.5rem);
+    border-top-right-radius: var(--radius,.5rem);
+    background-color: var(--bg-color,#221222);
+    color: var(--text-color,#fff);
+    transition: all .5s;    background-color: var(--color-primary);
+}
