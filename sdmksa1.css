@@ -1070,3 +1070,7 @@ div[aria-label="نافذة البحث والتصفية"],
     --badge-bg-color: var(--main-color);
     background-color: var(--badge-bg-color, red);
 }
+
+salla-apps-icons.s-apps-icons.hydrated {
+    display: none;
+}
