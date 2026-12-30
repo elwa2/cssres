@@ -18,6 +18,33 @@
     --color-title: #0f2925;
     --logo: url("data:image/svg+xml,%3C%3Fxml version='1.0' encoding='UTF-8'%3F%3E%3Csvg id='Layer_1' data-name='Layer 1' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 419 105.59'%3E%3Cdefs%3E%3Cstyle%3E .cls-1 %7B fill: %235b7571; %7D .cls-2 %7B fill: %231d1d1b; %7D %3C/style%3E%3C/defs%3E%3Cpath class='cls-1' d='M371.12,40.32c-4.58,9.03-8.6,17.15-12.8,25.19-5.08,9.71-10.36,19.3-15.45,29-3.82,7.28-9.29,11.06-17.95,11.08-8.71,.02-14.14-3.91-17.92-11.16-8.89-17.02-18.31-33.76-26.74-51.02-.35-.71-.39-1.74-1.72-2.11-1.82,7.22-3.69,14.41-5.43,21.63-2.85,11.83-9.37,21.57-18.52,29.12-7.96,6.57-17.77,9.77-28.1,11.07-10.57,1.33-21.17,.58-31.76,.68-14.79,.14-29.58,.04-44.37,.02-1.2,0-2.46,.31-3.69-.49V40.45h31.28c0,2.14,0,4.3,0,6.46,0,9.12-.04,18.24,0,27.36,0,1.62-.44,3.66,2.36,3.59,13.91-.34,27.86,.86,41.74-.73,11.67-1.34,19.81-8.63,23.03-19.9,4.12-14.42,8.27-28.84,12.64-43.19,3.61-11.85,15.28-17.18,26.02-12.15,3.71,1.74,6.38,4.66,8.35,8.12,9.36,16.49,18.63,33.03,27.9,49.57,1.84,3.29,3.5,6.68,5.19,9.93,1.01,.19,1.14-.49,1.4-1.02,9.83-19.75,21.36-38.55,31.99-57.85,3.57-6.48,9.01-10.62,17-10.47,8.49,.17,14.97,4.6,17.4,12.77,4.8,16.14,9.39,32.34,14.06,48.52,3.59,12.44,7.15,24.88,10.72,37.32,.43,1.52,.81,3.05,1.29,4.85h-31.23c-5.19-20.84-11.8-41.33-16.64-63.32Z'/%3E%3Cpath class='cls-2' d='M246.02,7.97c-2.79,9.47-5.5,18.62-8.31,28.16-5.05-3.6-10.16-6.32-16.06-7.33-2.7-.47-5.39-.48-8.09-.48-56.32-.02-112.65-.03-168.97,0-1.71,0-3.44,.14-5.12,.44-3.67,.66-5.51,2.9-5.47,6.7,.04,3.68,1.6,5.8,5.61,6.63,2.26,.47,4.65,.46,6.98,.46,18.12,.03,36.23-.07,54.35,.06,7.89,.06,15.74,.8,23.07,4.13,9.54,4.34,14.55,11.65,14.55,22.24,0,4.18,.02,8.34-1.16,12.44-3.71,12.95-13.6,18.24-25.63,20.91-8,1.78-16.15,1.54-24.27,1.53-26.87-.02-53.73,0-80.6,0-2.06,0-4.12,0-6.89,0,6.69-8.64,13-16.73,19.23-24.9,1.17-1.53,2.64-1.06,4.03-1.06,23.91-.03,47.82-.02,71.73,0,2.72,0,5.43-.01,8.07-.71,3.75-.99,5.43-3.36,5.3-7.34-.12-3.73-1.93-5.94-5.69-6.59-2.17-.37-4.41-.51-6.62-.52-20.33-.13-40.67,0-61-.39-8.23-.16-15.85-2.82-22.59-7.93C-.17,44.81-1.19,14.74,21.34,6.12c7.47-2.86,15.18-4.28,23.07-4.29,57.43-.1,114.86-.12,172.3,0,10.01,.02,19.77,1.9,29.32,6.15Z'/%3E%3C/svg%3E");
 }
+:root {
+    --color-primary: #5b7571;
+    --color-primary-dark: #354f4b;
+    --color-primary-light: #819b97;
+    --color-primary-v-light: #b4ceca;
+    --color-primary-reverse: #ffffff;
+    --pc-zoom-scale: 3;
+    --dm-bg-main: #23312e;
+    --dm-bg-sec: #0c6463;
+    --dm-text-main: #ffffff;
+    --dm-menus-bg: #061910;
+    --dm-menus-text: #061910;
+    --dm-p-bg: #041710;
+    --dm-p-text: #ffffff;
+    --dm-bg-main: #060a09;
+    --dm-bg-sec: #101716;
+    --dm-text-main: #ffffff;
+    --dm-text-sec: #ededed;
+    --dm-menus-bg: #23302d;
+    --dm-menus-text: #ffffff;
+}
+
+.dark #app {
+    --gradient-first: #3f5451;
+    --gradient-second: #78928e;
+    --gradient-text-color: #ffffff;
+}
 
 button.header-btn[aria-label="user-icon"]:nth-child(2) {
     display: none;
@@ -210,34 +237,7 @@ body#app.btns-gradient .s-button-primary {
     color: var(--gradient-text-color) !important;
     fill: var(--gradient-text-color) !important;
 }
-
-:root {
-    --color-primary: #5b7571;
-    --color-primary-dark: #354f4b;
-    --color-primary-light: #819b97;
-    --color-primary-v-light: #b4ceca;
-    --color-primary-reverse: #ffffff;
-    --pc-zoom-scale: 3;
-    --dm-bg-main: #23312e;
-    --dm-bg-sec: #0c6463;
-    --dm-text-main: #ffffff;
-    --dm-menus-bg: #061910;
-    --dm-menus-text: #061910;
-    --dm-p-bg: #041710;
-    --dm-p-text: #ffffff;
-    --dm-bg-main: #060a09;
-    --dm-bg-sec: #101716;
-    --dm-text-main: #ffffff;
-    --dm-text-sec: #ededed;
-    --dm-menus-bg: #23302d;
-    --dm-menus-text: #ffffff;
-}
-
-.dark #app {
-    --gradient-first: #3f5451;
-    --gradient-second: #78928e;
-    --gradient-text-color: #ffffff;
-}
+/* 
 
 .dark .footer-is-dark .store-footer__inner {
     background-color: #121f1c;
@@ -515,7 +515,7 @@ body#app.btns-gradient .s-button-primary {
     .store-footer .footer-foot>span {
         text-align: center;
     }
-}
+} */
 
 .s-block.enhanced-features {
     position: relative !important;
