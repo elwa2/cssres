@@ -1897,4 +1897,24 @@ body.hide-user-header #app header.store-header #mainnav .header-innerLeft salla-
 html body:not(.is_guest) #app #mainnav salla-user-menu > button[slot="login-btn"],
 html #app #mainnav salla-user-menu:has(#trigger-slot) > button[slot="login-btn"] {
   display: none !important;
+}/* رفع طبقة الهيدر الرئيسي وقائمة الحساب فوق شريط الأقسام والبانرات */
+header.store-header {
+  position: relative;
+  z-index: 45;
+}
+
+header.store-header #mainnav {
+  position: relative;
+  z-index: 42;
+}
+
+header.store-header:has(.s-user-menu-toggler.opened),
+header.store-header #mainnav:has(.s-user-menu-toggler.opened),
+header.store-header #mainnav > .inner:has(.s-user-menu-toggler.opened),
+header.store-header .s-user-menu-relative-dropdown:has(.s-user-menu-toggler.opened) {
+  z-index: 99 !important;
+}
+
+header.store-header .s-user-menu-toggler.opened .s-user-menu-dropdown {
+  z-index: 100 !important;
 }
