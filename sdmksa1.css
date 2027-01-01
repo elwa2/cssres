@@ -1575,3 +1575,321 @@ html.dark body #app header.store-header #mainnav .aali-header-cart-cls .s-cart-s
     color: var(--text-color,#fff);
     transition: all .5s;    background-color: var(--color-primary);
 }
+
+
+
+
+
+
+#app header.store-header #mainnav.main-nav-container {
+  min-height: 68px !important;
+}
+
+#app header.store-header #mainnav .inner::after {
+  top: 4px !important;
+  bottom: 4px !important;
+  left: 8px !important;
+  right: 8px !important;
+}
+
+#app header.store-header #mainnav .header-inner-wrapper {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
+  align-items: center !important;
+  column-gap: 6px !important;
+  min-height: 68px !important;
+  padding: 6px 12px !important;
+  --header-icons-gap: 5px;
+}
+
+#app header.store-header #mainnav .header-innerRight,
+#app header.store-header #mainnav .header-innerLeft {
+  position: relative !important;
+  z-index: 3 !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+#app header.store-header #mainnav .header-innerRight {
+  justify-content: flex-start !important;
+}
+
+#app header.store-header #mainnav .header-innerLeft {
+  justify-content: flex-end !important;
+  gap: var(--header-icons-gap) !important;
+}
+
+#app header.store-header #mainnav .header-innerRight-icons {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: var(--header-icons-gap) !important;
+  flex: 0 0 auto !important;
+}
+
+#app header.store-header #mainnav .header-innerLeft > div,
+#app header.store-header #mainnav .header-innerLeft > .header-buttons.menu-btn-currency,
+#app header.store-header #mainnav .header-innerLeft > div:has(> salla-user-menu) {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: var(--header-icons-gap) !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.hide-user-header #app header.store-header #mainnav .header-innerLeft salla-user-menu.aali-header-user,
+#app header.store-header #mainnav .header-innerLeft salla-user-menu.aali-header-user {
+  width: auto !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+  pointer-events: auto !important;
+  overflow: visible !important;
+}
+
+#app header.store-header #mainnav .aali-header-cart-cls,
+#app header.store-header #mainnav .aali-header-cart-cls .s-cart-summary-wrapper {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 32px !important;
+  height: 32px !important;
+  min-height: 32px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#app header.store-header #mainnav .header-innerRight-icons .mburger,
+#app header.store-header #mainnav .header-innerRight-icons .dm-toggler,
+#app header.store-header #mainnav .header-innerRight-icons .search-btn.hdr-srch,
+#app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls #s-cart-icon,
+#app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls .cart-sum-icon,
+#app header.store-header #mainnav .header-innerLeft .header-loc-btn,
+#app header.store-header #mainnav .header-innerLeft .header-signInBtn,
+#app header.store-header #mainnav .header-innerLeft .s-user-menu-login-btn,
+#app header.store-header #mainnav .header-innerLeft [data-external-guest-wishlist-btn],
+#app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger,
+#app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger-avatar {
+  position: relative !important;
+  flex: 0 0 auto !important;
+  width: 32px !important;
+  min-width: 32px !important;
+  height: 32px !important;
+  min-height: 32px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  inset: auto !important;
+  border-radius: 9999px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+}
+
+#app header.store-header #mainnav .header-innerRight-icons .mburger .header-menu-icon {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+ 
+
+#app header.store-header #mainnav .header-innerRight-icons svg,
+#app header.store-header #mainnav .header-innerLeft svg {
+  width: 18px !important;
+  height: 18px !important;
+  margin: 0 !important;
+  flex-shrink: 0 !important;
+}
+
+#app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls .s-cart-summary-count {
+  top: -3px !important;
+  right: -3px !important;
+  left: auto !important;
+  z-index: 2 !important;
+  pointer-events: none !important;
+}
+
+#app header.store-header #mainnav .header-logo-wrapper {
+  position: relative !important;
+  z-index: 2 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: visible !important;
+}
+
+#app header.store-header #mainnav .header-logo-wrapper .navbar-brand {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: visible !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
+  width: auto !important;
+  height: 60px !important;
+  max-height: 60px !important;
+  max-width: 24vw !important;
+  object-fit: contain !important;
+  transform: scale(1.26) !important;
+  transform-origin: center !important;
+  will-change: transform;
+}
+
+.dark #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
+  height: 52px !important;
+  max-height: 52px !important;
+  transform: scale(1.2) !important;
+}
+
+#app header.store-header #mainnav.fixed-pinned,
+#app header.store-header #mainnav.fixed-pinned .header-inner-wrapper {
+  min-height: 60px !important;
+}
+
+#app header.store-header #mainnav.fixed-pinned .header-logo-wrapper .navbar-brand img.main-logo {
+  width: auto !important;
+  height: 46px !important;
+  max-height: 46px !important;
+  max-width: 24vw !important;
+  object-fit: contain !important;
+  transform: scale(1.16) !important;
+  transform-origin: center !important;
+  will-change: transform;
+}
+
+@media (max-width: 390px) {
+  #app header.store-header #mainnav .header-inner-wrapper {
+    column-gap: 4px !important;
+    padding: 6px 10px !important;
+    --header-icons-gap: 4px;
+  }
+
+  #app header.store-header #mainnav .aali-header-cart-cls,
+  #app header.store-header #mainnav .aali-header-cart-cls .s-cart-summary-wrapper {
+    min-width: 30px !important;
+    height: 30px !important;
+    min-height: 30px !important;
+  }
+
+  #app header.store-header #mainnav .header-innerRight-icons .mburger,
+  #app header.store-header #mainnav .header-innerRight-icons .dm-toggler,
+  #app header.store-header #mainnav .header-innerRight-icons .search-btn.hdr-srch,
+  #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls #s-cart-icon,
+  #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls .cart-sum-icon,
+  #app header.store-header #mainnav .header-innerLeft .header-loc-btn,
+  #app header.store-header #mainnav .header-innerLeft .header-signInBtn,
+  #app header.store-header #mainnav .header-innerLeft .s-user-menu-login-btn,
+  #app header.store-header #mainnav .header-innerLeft [data-external-guest-wishlist-btn],
+  #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger,
+  #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger-avatar {
+    width: 30px !important;
+    min-width: 30px !important;
+    height: 30px !important;
+    min-height: 30px !important;
+  }
+
+  #app header.store-header #mainnav .header-innerRight-icons svg,
+  #app header.store-header #mainnav .header-innerLeft svg {
+    width: 16px !important;
+    height: 16px !important;
+  }
+
+  #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
+    max-width: 90px !important;
+    height: 56px !important;
+    max-height: 56px !important;
+    transform: scale(1.24) !important;
+  }
+}
+
+@media (min-width: 640px) {
+  #app header.store-header #mainnav.main-nav-container,
+  #app header.store-header #mainnav .header-inner-wrapper {
+    min-height: 76px !important;
+  }
+
+  #app header.store-header #mainnav .header-inner-wrapper {
+    padding: 8px 18px !important;
+    --header-icons-gap: 8px;
+  }
+
+  #app header.store-header #mainnav .aali-header-cart-cls,
+  #app header.store-header #mainnav .aali-header-cart-cls .s-cart-summary-wrapper {
+    min-width: 36px !important;
+    height: 36px !important;
+    min-height: 36px !important;
+  }
+
+  #app header.store-header #mainnav .header-innerRight-icons .mburger,
+  #app header.store-header #mainnav .header-innerRight-icons .dm-toggler,
+  #app header.store-header #mainnav .header-innerRight-icons .search-btn.hdr-srch,
+  #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls #s-cart-icon,
+  #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls .cart-sum-icon,
+  #app header.store-header #mainnav .header-innerLeft .header-loc-btn,
+  #app header.store-header #mainnav .header-innerLeft .header-signInBtn,
+  #app header.store-header #mainnav .header-innerLeft .s-user-menu-login-btn,
+  #app header.store-header #mainnav .header-innerLeft [data-external-guest-wishlist-btn],
+  #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger,
+  #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger-avatar {
+    width: 36px !important;
+    min-width: 36px !important;
+    height: 36px !important;
+    min-height: 36px !important;
+  }
+
+  #app header.store-header #mainnav .header-innerRight-icons svg,
+  #app header.store-header #mainnav .header-innerLeft svg {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
+    height: 62px !important;
+    max-height: 62px !important;
+    max-width: 170px !important;
+    transform: scale(1.24) !important;
+  }
+
+  #app header.store-header #mainnav.fixed-pinned .header-logo-wrapper .navbar-brand img.main-logo {
+    max-width: 150px !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  #app header.store-header #mainnav.main-nav-container,
+  #app header.store-header #mainnav .header-inner-wrapper {
+    min-height: 82px !important;
+  }
+
+  #app header.store-header #mainnav .header-inner-wrapper {
+    padding: 8px 22px !important;
+    --header-icons-gap: 10px;
+  }
+
+  #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
+    height: 66px !important;
+    max-height: 66px !important;
+    max-width: 200px !important;
+    transform: scale(1.22) !important;
+  }
+}
