@@ -1893,3 +1893,8 @@ body.hide-user-header #app header.store-header #mainnav .header-innerLeft salla-
     transform: scale(1.22) !important;
   }
 }
+
+html body:not(.is_guest) #app #mainnav salla-user-menu > button[slot="login-btn"],
+html #app #mainnav salla-user-menu:has(#trigger-slot) > button[slot="login-btn"] {
+  display: none !important;
+}
