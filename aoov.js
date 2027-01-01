@@ -11,7 +11,7 @@
         { 
             id: "1578430684", 
             name: "AOV signature", 
-            price: "190", 
+            price: "129.57", 
             before_price: "", // إذا كان هناك سعر قبل الخصم ضعه هنا
             image: "https://cdn.salla.sa/PdEOwq/5aa0fd97-e589-4ad1-aa65-f465158345c8-500x500-vsQ2RkEamzhhqK1cJ2t4T7X38VQ2ykFtSs4wEt4G.jpg"
         },
