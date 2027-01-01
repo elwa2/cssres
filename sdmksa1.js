@@ -2,6 +2,7 @@
 
 
 
+
  
 
 
@@ -3194,7 +3195,6 @@
 
 
 
-
 (() => {
   const STYLE_ID = 'sdm-drawer-logo-style';
 
@@ -3329,4 +3329,317 @@
     injectStyles();
     injectDrawerLogo();
   });
+})();
+
+
+
+
+
+
+
+(function () {
+  var STYLE_ID = 'sdm-meta-pair-style';
+  var WRAPPER_CLASS = 'sdm-meta-pair';
+
+  function injectStyles() {
+    if (document.getElementById(STYLE_ID)) return;
+    var style = document.createElement('style');
+    style.id = STYLE_ID;
+    style.textContent =
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + '{' +
+        'display:grid;' +
+        'grid-template-columns:repeat(2,minmax(0,1fr));' +
+        'gap:.625rem;' +
+        'width:100%;' +
+        'margin:0;' +
+      '}' +
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + ':has(> :only-child){' +
+        'grid-template-columns:1fr;' +
+      '}' +
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + ' > .sku-wrapper,' +
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + ' > .product-wght-or-size-guide{' +
+        'display:flex;' +
+        'flex-direction:column;' +
+        'align-items:center;' +
+        'justify-content:center;' +
+        'text-align:center;' +
+        'gap:.25rem;' +
+        'width:100%;' +
+        'min-width:0;' +
+        'min-height:50px;' +
+        'margin:0;' +
+        'padding:.5rem .65rem;' +
+        'border-radius:var(--pp-radius-sm,.75rem);' +
+        'border:1px solid var(--pp-border,rgba(0,0,0,.08));' +
+        'background:var(--pp-surface,#ffffff);' +
+        'box-shadow:none;' +
+        'box-sizing:border-box;' +
+      '}' +
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + ' .sku-wrapper > div:first-child{' +
+        'display:inline-flex;' +
+        'align-items:center;' +
+        'justify-content:center;' +
+        'gap:.3rem;' +
+        'font-size:.75rem;' +
+        'line-height:1.2;' +
+        'color:var(--pp-muted,#6b7280);' +
+      '}' +
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + ' .sku-wrapper > div:first-child i,' +
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + ' .sku-wrapper > div:first-child span{' +
+        'margin:0;' +
+        'color:inherit;' +
+      '}' +
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + ' .sku-wrapper > div:first-child i{' +
+        'color:var(--color-primary,#5b7571);' +
+      '}' +
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + ' .product-sku{' +
+        'font-size:.825rem;' +
+        'font-weight:700;' +
+        'line-height:1.25;' +
+        'color:var(--pp-text,#1f2937);' +
+        'max-width:100%;' +
+        'overflow:hidden;' +
+        'text-overflow:ellipsis;' +
+        'white-space:nowrap;' +
+      '}' +
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + ' .product-wght-wrapper{' +
+        'display:flex;' +
+        'flex-direction:column;' +
+        'align-items:center;' +
+        'justify-content:center;' +
+        'gap:.25rem;' +
+        'width:100%;' +
+        'margin:0;' +
+      '}' +
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + ' .product-wght-wrapper .form-label--icon{' +
+        'display:inline-flex;' +
+        'align-items:center;' +
+        'justify-content:center;' +
+        'gap:.3rem;' +
+        'font-size:.75rem;' +
+        'font-weight:400;' +
+        'line-height:1.2;' +
+        'color:var(--pp-muted,#6b7280);' +
+        'margin:0;' +
+      '}' +
+      '.aali-product-page .pp-info .' + WRAPPER_CLASS + ' .product-weight{' +
+        'font-size:.825rem;' +
+        'font-weight:700;' +
+        'line-height:1.25;' +
+        'color:var(--pp-text,#1f2937);' +
+      '}' +
+      '.dark .aali-product-page .pp-info .' + WRAPPER_CLASS + ' > .sku-wrapper,' +
+      '.dark .aali-product-page .pp-info .' + WRAPPER_CLASS + ' > .product-wght-or-size-guide{' +
+        'background:var(--pp-surface,var(--dm-bg-sec,#010612));' +
+        'border-color:var(--pp-border,rgba(255,255,255,.12));' +
+      '}' +
+      '.dark .aali-product-page .pp-info .' + WRAPPER_CLASS + ' .sku-wrapper > div:first-child i,' +
+      '.dark .aali-product-page .pp-info .' + WRAPPER_CLASS + ' .product-wght-wrapper .form-label--icon i{' +
+        'color:var(--dm-text-main,#ffffff);' +
+      '}';
+    document.head.appendChild(style);
+  }
+
+  function arrangeProductMeta() {
+    var info = document.querySelector('.aali-product-page .pp-info.prod-main-content');
+    if (!info) return;
+    var purchase = info.querySelector('.pp-purchase');
+    if (!purchase || !purchase.parentNode) return;
+    var sku = info.querySelector('.sku-wrapper');
+    var weight = info.querySelector('.product-wght-or-size-guide');
+    if (!sku && !weight) return;
+
+    var pair = info.querySelector('.' + WRAPPER_CLASS);
+    if (
+      pair &&
+      purchase.nextElementSibling === pair &&
+      (!sku || sku.parentNode === pair) &&
+      (!weight || weight.parentNode === pair)
+    ) {
+      return;
+    }
+
+    if (!pair) {
+      pair = document.createElement('div');
+      pair.classList.add(WRAPPER_CLASS);
+    }
+
+    if (purchase.nextElementSibling !== pair) {
+      purchase.insertAdjacentElement('afterend', pair);
+    }
+
+    if (sku && sku.parentNode !== pair) {
+      pair.appendChild(sku);
+    }
+    if (weight && weight.parentNode !== pair) {
+      pair.appendChild(weight);
+    }
+  }
+
+  function init() {
+    injectStyles();
+    arrangeProductMeta();
+    var observer = new MutationObserver(function () {
+      arrangeProductMeta();
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+
+
+
+
+
+
+
+
+(function () {
+  if (document.getElementById('sdm-back-to-top')) return;
+
+  const style = document.createElement('style');
+  style.id = 'sdm-back-to-top-style';
+  style.textContent = `
+    #sdm-back-to-top {
+      position: fixed;
+      left: 20px;
+      bottom: 24px;
+      z-index: 99989;
+      width: 46px;
+      height: 46px;
+      padding: 0;
+      margin: 0;
+      border: none;
+      border-radius: 50%;
+      background: #ffffff;
+      color: var(--color-primary, #5b7571);
+      box-shadow: 0 6px 20px rgba(18, 41, 36, 0.18);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(14px) scale(0.92);
+      transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    #sdm-back-to-top.is-visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0) scale(1);
+    }
+
+    #sdm-back-to-top:hover {
+      background: linear-gradient(135deg, #354f4b, #5b7571);
+      color: #ffffff;
+      transform: translateY(-3px) scale(1.04);
+    }
+
+    #sdm-back-to-top:active {
+      transform: translateY(0) scale(0.96);
+    }
+
+    #sdm-back-to-top .sdm-btt-ring {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      transform: rotate(-90deg);
+      pointer-events: none;
+    }
+
+    #sdm-back-to-top .sdm-btt-track {
+      fill: none;
+      stroke: rgba(91, 117, 113, 0.18);
+      stroke-width: 2.5;
+    }
+
+    #sdm-back-to-top .sdm-btt-progress {
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      transition: stroke-dashoffset 0.08s linear;
+    }
+
+    #sdm-back-to-top .sdm-btt-arrow {
+      position: relative;
+      z-index: 1;
+      width: 20px;
+      height: 20px;
+      display: block;
+    }
+
+    html.dark #sdm-back-to-top,
+    .dark #sdm-back-to-top {
+      background: #101716;
+      color: #8fb5ac;
+      box-shadow: 0 6px 22px rgba(0, 0, 0, 0.45);
+    }
+
+    html.dark #sdm-back-to-top:hover,
+    .dark #sdm-back-to-top:hover {
+      background: linear-gradient(135deg, #354f4b, #5b7571);
+      color: #ffffff;
+    }
+
+    @media (max-width: 767px) {
+      #sdm-back-to-top {
+        left: 14px;
+        bottom: 84px;
+        width: 42px;
+        height: 42px;
+      }
+      body.aali-purchase-floating.product-single #sdm-back-to-top {
+        bottom: 155px;
+      }
+    }
+  `;
+  document.head.appendChild(style);
+
+  const r = 21;
+  const circumference = 2 * Math.PI * r;
+
+  const btn = document.createElement('button');
+  btn.id = 'sdm-back-to-top';
+  btn.type = 'button';
+  btn.setAttribute('aria-label', 'العودة إلى الأعلى');
+  btn.title = 'العودة إلى الأعلى';
+  btn.innerHTML = `
+    <svg class="sdm-btt-ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="sdm-btt-track" cx="24" cy="24" r="${r}"></circle>
+      <circle class="sdm-btt-progress" cx="24" cy="24" r="${r}"
+        stroke-dasharray="${circumference}"
+        stroke-dashoffset="${circumference}"></circle>
+    </svg>
+    <svg class="sdm-btt-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"></path>
+      <path d="M5 12l7-7 7 7"></path>
+    </svg>
+  `;
+  document.body.appendChild(btn);
+
+  const progressCircle = btn.querySelector('.sdm-btt-progress');
+
+  const updateScroll = () => {
+    const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+    const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    const progress = docHeight > 0 ? Math.min(1, Math.max(0, scrollTop / docHeight)) : 0;
+
+    progressCircle.style.strokeDashoffset = circumference * (1 - progress);
+    btn.classList.toggle('is-visible', scrollTop > 300);
+  };
+
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  window.addEventListener('scroll', updateScroll, { passive: true });
+  updateScroll();
 })();
