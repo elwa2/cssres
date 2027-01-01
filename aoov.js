@@ -10,34 +10,19 @@
     const PRODUCTS_POOL = [
         { 
             id: "1578430684", 
-            name: "AOV signature", 
-            price: "129.57", 
+            name: "signature", 
+            price: "145", 
             before_price: "", // إذا كان هناك سعر قبل الخصم ضعه هنا
             image: "https://cdn.salla.sa/PdEOwq/5aa0fd97-e589-4ad1-aa65-f465158345c8-500x500-vsQ2RkEamzhhqK1cJ2t4T7X38VQ2ykFtSs4wEt4G.jpg"
         },
-        { 
-            id: "1245680239", 
-            name: "توزيعات اوڤ", 
-            price: "173.04", 
-            before_price: "", 
-            image: "https://cdn.salla.sa/PdEOwq/a2254331-93e5-4825-9a23-c47af7f21e60-1000x1000-ohbPIVSLBzvP2K2VIepMkd5htO1PM1Gn4uDOCPgf.jpg" 
-        },
+   
         { 
             id: "1677469918", 
             name: "SIGNATURE", 
-            price: "156.52", 
+            price: "180", 
             before_price: "", 
             image: "https://cdn.salla.sa/PdEOwq/df06e03c-af31-42d7-8d74-e3c98b62f77d-1000x1000-YaDJbHoxybs3lIzSAHJdHdrHnUgT558PbwgkSS7C.jpg" 
-        },
-        { 
-            id: "1249952970", 
-            name: "Summer box", 
-            price: "490", 
-            before_price: "", 
-            image: "https://cdn.assets.salla.network/themes/581928698/1.199.0/images/placeholder.png",
-            out_of_stock: true // قمت بتحديد هذا المنتج كـ "نفدت الكمية" بناءً على الكود الذي أرسلته حتى لا يظهر للعملاء للشراء
         }
-        // يمكنك إضافة المزيد من المنتجات هنا بنسخ نفس القالب 👆
     ];
 
     // ---------------------------------------------------------
