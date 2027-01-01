@@ -17,7 +17,7 @@
     --color-text-reverse: #ffffff;
     --color-title: #0f2925;
     --logo: url("data:image/svg+xml,%3C%3Fxml version='1.0' encoding='UTF-8'%3F%3E%3Csvg id='Layer_1' data-name='Layer 1' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 419 105.59'%3E%3Cdefs%3E%3Cstyle%3E .cls-1 %7B fill: %235b7571; %7D .cls-2 %7B fill: %231d1d1b; %7D %3C/style%3E%3C/defs%3E%3Cpath class='cls-1' d='M371.12,40.32c-4.58,9.03-8.6,17.15-12.8,25.19-5.08,9.71-10.36,19.3-15.45,29-3.82,7.28-9.29,11.06-17.95,11.08-8.71,.02-14.14-3.91-17.92-11.16-8.89-17.02-18.31-33.76-26.74-51.02-.35-.71-.39-1.74-1.72-2.11-1.82,7.22-3.69,14.41-5.43,21.63-2.85,11.83-9.37,21.57-18.52,29.12-7.96,6.57-17.77,9.77-28.1,11.07-10.57,1.33-21.17,.58-31.76,.68-14.79,.14-29.58,.04-44.37,.02-1.2,0-2.46,.31-3.69-.49V40.45h31.28c0,2.14,0,4.3,0,6.46,0,9.12-.04,18.24,0,27.36,0,1.62-.44,3.66,2.36,3.59,13.91-.34,27.86,.86,41.74-.73,11.67-1.34,19.81-8.63,23.03-19.9,4.12-14.42,8.27-28.84,12.64-43.19,3.61-11.85,15.28-17.18,26.02-12.15,3.71,1.74,6.38,4.66,8.35,8.12,9.36,16.49,18.63,33.03,27.9,49.57,1.84,3.29,3.5,6.68,5.19,9.93,1.01,.19,1.14-.49,1.4-1.02,9.83-19.75,21.36-38.55,31.99-57.85,3.57-6.48,9.01-10.62,17-10.47,8.49,.17,14.97,4.6,17.4,12.77,4.8,16.14,9.39,32.34,14.06,48.52,3.59,12.44,7.15,24.88,10.72,37.32,.43,1.52,.81,3.05,1.29,4.85h-31.23c-5.19-20.84-11.8-41.33-16.64-63.32Z'/%3E%3Cpath class='cls-2' d='M246.02,7.97c-2.79,9.47-5.5,18.62-8.31,28.16-5.05-3.6-10.16-6.32-16.06-7.33-2.7-.47-5.39-.48-8.09-.48-56.32-.02-112.65-.03-168.97,0-1.71,0-3.44,.14-5.12,.44-3.67,.66-5.51,2.9-5.47,6.7,.04,3.68,1.6,5.8,5.61,6.63,2.26,.47,4.65,.46,6.98,.46,18.12,.03,36.23-.07,54.35,.06,7.89,.06,15.74,.8,23.07,4.13,9.54,4.34,14.55,11.65,14.55,22.24,0,4.18,.02,8.34-1.16,12.44-3.71,12.95-13.6,18.24-25.63,20.91-8,1.78-16.15,1.54-24.27,1.53-26.87-.02-53.73,0-80.6,0-2.06,0-4.12,0-6.89,0,6.69-8.64,13-16.73,19.23-24.9,1.17-1.53,2.64-1.06,4.03-1.06,23.91-.03,47.82-.02,71.73,0,2.72,0,5.43-.01,8.07-.71,3.75-.99,5.43-3.36,5.3-7.34-.12-3.73-1.93-5.94-5.69-6.59-2.17-.37-4.41-.51-6.62-.52-20.33-.13-40.67,0-61-.39-8.23-.16-15.85-2.82-22.59-7.93C-.17,44.81-1.19,14.74,21.34,6.12c7.47-2.86,15.18-4.28,23.07-4.29,57.43-.1,114.86-.12,172.3,0,10.01,.02,19.77,1.9,29.32,6.15Z'/%3E%3C/svg%3E");
- 
+
     --color-primary: #5b7571;
     --color-primary-dark: #354f4b;
     --color-primary-light: #819b97;
@@ -235,7 +235,9 @@ body#app.btns-gradient .s-button-primary {
     border-width: 0 !important;
     color: var(--gradient-text-color) !important;
     fill: var(--gradient-text-color) !important;
-}.store-footer__inner {
+}
+
+.store-footer__inner {
     --footer-bg-color: #ffffff;
     --footer-text-color: #f9f9f9;
     background: linear-gradient(90deg, transparent, var(--main-color), var(--main-text-color2));
@@ -249,6 +251,7 @@ body#app.btns-gradient .s-button-primary {
 .store-footer a img.main-logo.light-logo.h-auto.w-auto.max-w-full.object-contain {
     filter: invert(1) brightness(4.5);
 }
+
 /* 
 
 .dark .footer-is-dark .store-footer__inner {
@@ -1082,224 +1085,224 @@ salla-contacts.s-contacts.hydrated {
 
 
 @media (max-width: 1023px) {
-  body #app footer.store-footer {
-    border-top-left-radius: 18px !important;
-    border-top-right-radius: 18px !important;
-    padding-top: 1.5rem !important;
-    padding-bottom: calc(78px + 1.25rem) !important;
-    margin-top: 1.5rem !important;
-  }
+    body #app footer.store-footer {
+        border-top-left-radius: 18px !important;
+        border-top-right-radius: 18px !important;
+        padding-top: 1.5rem !important;
+        padding-bottom: calc(78px + 1.25rem) !important;
+        margin-top: 1.5rem !important;
+    }
 
-  body #app footer.store-footer .footer-container {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: stretch !important;
-    gap: 0 !important;
-    padding-inline: 0.75rem !important;
-  }
+    body #app footer.store-footer .footer-container {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 0 !important;
+        padding-inline: 0.75rem !important;
+    }
 
-  body #app footer.store-footer .footer_top {
-    display: contents !important;
-  }
+    body #app footer.store-footer .footer_top {
+        display: contents !important;
+    }
 
-  body #app footer.store-footer .footer_logo {
-    order: 1 !important;
-    margin: 0 auto 0.65rem !important;
-    max-width: 5.25rem !important;
-  }
+    body #app footer.store-footer .footer_logo {
+        order: 1 !important;
+        margin: 0 auto 0.65rem !important;
+        max-width: 5.25rem !important;
+    }
 
-  body #app footer.store-footer .footer_top > p:empty {
-    display: none !important;
-  }
+    body #app footer.store-footer .footer_top>p:empty {
+        display: none !important;
+    }
 
-  body #app footer.store-footer .footer_top > p {
-    order: 2 !important;
-    max-width: 100% !important;
-    margin: 0 auto 0.9rem !important;
-    font-size: 0.82rem !important;
-    line-height: 1.65 !important;
-    text-align: center !important;
-  }
+    body #app footer.store-footer .footer_top>p {
+        order: 2 !important;
+        max-width: 100% !important;
+        margin: 0 auto 0.9rem !important;
+        font-size: 0.82rem !important;
+        line-height: 1.65 !important;
+        text-align: center !important;
+    }
 
-  body #app footer.store-footer [data-sdm-divider="1"] {
-    order: 3 !important;
-    margin: 0 0 1rem 0 !important;
-  }
+    body #app footer.store-footer [data-sdm-divider="1"] {
+        order: 3 !important;
+        margin: 0 0 1rem 0 !important;
+    }
 
-  body #app footer.store-footer .footer-links {
-    order: 4 !important;
-    margin: 0 0 0.95rem 0 !important;
-    width: 100% !important;
-  }
+    body #app footer.store-footer .footer-links {
+        order: 4 !important;
+        margin: 0 0 0.95rem 0 !important;
+        width: 100% !important;
+    }
 
-  body #app footer.store-footer .footer-links > h3 {
-    font-size: 0.95rem !important;
-    margin: 0 0 0.7rem 0 !important;
-  }
+    body #app footer.store-footer .footer-links>h3 {
+        font-size: 0.95rem !important;
+        margin: 0 0 0.7rem 0 !important;
+    }
 
-  body #app footer.store-footer .footer-list.store-links-items {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 0.5rem !important;
-  }
+    body #app footer.store-footer .footer-list.store-links-items {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.5rem !important;
+    }
 
-  body #app footer.store-footer .footer-list__item > a {
-    min-height: 44px !important;
-    padding: 0.4rem 0.5rem !important;
-    gap: 0.4rem !important;
-    border-radius: 10px !important;
-    font-size: 0.74rem !important;
-    line-height: 1.3 !important;
-  }
+    body #app footer.store-footer .footer-list__item>a {
+        min-height: 44px !important;
+        padding: 0.4rem 0.5rem !important;
+        gap: 0.4rem !important;
+        border-radius: 10px !important;
+        font-size: 0.74rem !important;
+        line-height: 1.3 !important;
+    }
 
-  body #app footer.store-footer [data-sdm-link-icon="1"] {
-    width: 28px !important;
-    height: 28px !important;
-    flex: 0 0 28px !important;
-    border-radius: 7px !important;
-  }
+    body #app footer.store-footer [data-sdm-link-icon="1"] {
+        width: 28px !important;
+        height: 28px !important;
+        flex: 0 0 28px !important;
+        border-radius: 7px !important;
+    }
 
-  body #app footer.store-footer [data-sdm-link-icon="1"] svg {
-    width: 15px !important;
-    height: 15px !important;
-  }
+    body #app footer.store-footer [data-sdm-link-icon="1"] svg {
+        width: 15px !important;
+        height: 15px !important;
+    }
 
-  body #app footer.store-footer [data-sdm-link-text="1"] {
-    padding-inline-end: 0 !important;
-    text-align: center !important;
-  }
+    body #app footer.store-footer [data-sdm-link-text="1"] {
+        padding-inline-end: 0 !important;
+        text-align: center !important;
+    }
 
-  body #app footer.store-footer .footer-contact {
-    margin: 0.85rem 0 0 0 !important;
-    width: 100% !important;
-  }
+    body #app footer.store-footer .footer-contact {
+        margin: 0.85rem 0 0 0 !important;
+        width: 100% !important;
+    }
 
-  body #app footer.store-footer .footer-contact .s-contacts-title {
-    font-size: 0.85rem !important;
-    margin: 0 0 0.55rem 0 !important;
-  }
+    body #app footer.store-footer .footer-contact .s-contacts-title {
+        font-size: 0.85rem !important;
+        margin: 0 0 0.55rem 0 !important;
+    }
 
-  body #app footer.store-footer .footer-contact .s-contacts-list {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 0.5rem !important;
-  }
+    body #app footer.store-footer .footer-contact .s-contacts-list {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.5rem !important;
+    }
 
-  body #app footer.store-footer .footer-contact .s-contacts-item {
-    min-height: 42px !important;
-    padding: 0.35rem 0.5rem !important;
-    gap: 0.4rem !important;
-    border-radius: 10px !important;
-    font-size: 0.72rem !important;
-  }
+    body #app footer.store-footer .footer-contact .s-contacts-item {
+        min-height: 42px !important;
+        padding: 0.35rem 0.5rem !important;
+        gap: 0.4rem !important;
+        border-radius: 10px !important;
+        font-size: 0.72rem !important;
+    }
 
-  body #app footer.store-footer .footer-contact .s-contacts-icon {
-    width: 28px !important;
-    height: 28px !important;
-    flex: 0 0 28px !important;
-    border-radius: 7px !important;
-  }
+    body #app footer.store-footer .footer-contact .s-contacts-icon {
+        width: 28px !important;
+        height: 28px !important;
+        flex: 0 0 28px !important;
+        border-radius: 7px !important;
+    }
 
-  body #app footer.store-footer .footer-contact .s-contacts-icon svg {
-    width: 13px !important;
-    height: 13px !important;
-  }
+    body #app footer.store-footer .footer-contact .s-contacts-icon svg {
+        width: 13px !important;
+        height: 13px !important;
+    }
 
-  body #app footer.store-footer .footer-bottom__inside-footer-top {
-    order: 5 !important;
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 0.5rem !important;
-    margin: 0 0 1rem 0 !important;
-  }
+    body #app footer.store-footer .footer-bottom__inside-footer-top {
+        order: 5 !important;
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.5rem !important;
+        margin: 0 0 1rem 0 !important;
+    }
 
-  body #app footer.store-footer .footer-bottom__inside-footer-top salla-trust-badges.s-trust-badges-wrapper,
-  body #app footer.store-footer .footer-bottom__inside-footer-top .footer-tax-wrapper {
-    min-height: 64px !important;
-    padding: 0.55rem 0.45rem !important;
-    gap: 0.45rem !important;
-    border-radius: 10px !important;
-    min-width: 0 !important;
-    overflow: hidden !important;
-  }
+    body #app footer.store-footer .footer-bottom__inside-footer-top salla-trust-badges.s-trust-badges-wrapper,
+    body #app footer.store-footer .footer-bottom__inside-footer-top .footer-tax-wrapper {
+        min-height: 64px !important;
+        padding: 0.55rem 0.45rem !important;
+        gap: 0.45rem !important;
+        border-radius: 10px !important;
+        min-width: 0 !important;
+        overflow: hidden !important;
+    }
 
-  body #app footer.store-footer .s-trust-badges-image {
-    width: 34px !important;
-    height: 34px !important;
-  }
+    body #app footer.store-footer .s-trust-badges-image {
+        width: 34px !important;
+        height: 34px !important;
+    }
 
-  body #app footer.store-footer .s-trust-badges-content {
-    margin: 0 !important;
-  }
+    body #app footer.store-footer .s-trust-badges-content {
+        margin: 0 !important;
+    }
 
-  body #app footer.store-footer .s-trust-badges-label,
-  body #app footer.store-footer .footer-tax-number p {
-    font-size: 0.68rem !important;
-    margin: 0 0 0.1rem 0 !important;
-  }
+    body #app footer.store-footer .s-trust-badges-label,
+    body #app footer.store-footer .footer-tax-number p {
+        font-size: 0.68rem !important;
+        margin: 0 0 0.1rem 0 !important;
+    }
 
-  body #app footer.store-footer .s-trust-badges-number,
-  body #app footer.store-footer #tax-num {
-    font-size: clamp(0.66rem, 2.8vw, 0.78rem) !important;
-    white-space: nowrap !important;
-  }
+    body #app footer.store-footer .s-trust-badges-number,
+    body #app footer.store-footer #tax-num {
+        font-size: clamp(0.66rem, 2.8vw, 0.78rem) !important;
+        white-space: nowrap !important;
+    }
 
-  body #app footer.store-footer .footer-social-outer {
-    order: 6 !important;
-    margin: 0 !important;
-  }
+    body #app footer.store-footer .footer-social-outer {
+        order: 6 !important;
+        margin: 0 !important;
+    }
 
-  body #app footer.store-footer [data-sdm-follow-title="1"] {
-    font-size: 0.82rem !important;
-    margin: 0 0 0.55rem 0 !important;
-  }
+    body #app footer.store-footer [data-sdm-follow-title="1"] {
+        font-size: 0.82rem !important;
+        margin: 0 0 0.55rem 0 !important;
+    }
 
-  body #app footer.store-footer .s-social-list {
-    gap: 0.45rem !important;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-  }
+    body #app footer.store-footer .s-social-list {
+        gap: 0.45rem !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+    }
 
-  body #app footer.store-footer .s-social-link a {
-    width: 36px !important;
-    height: 36px !important;
-    border-radius: 9px !important;
-  }
+    body #app footer.store-footer .s-social-link a {
+        width: 36px !important;
+        height: 36px !important;
+        border-radius: 9px !important;
+    }
 
-  body #app footer.store-footer .s-social-link a svg {
-    width: 15px !important;
-    height: 15px !important;
-  }
+    body #app footer.store-footer .s-social-link a svg {
+        width: 15px !important;
+        height: 15px !important;
+    }
 
-  body #app footer.store-footer > span.line {
-    margin: 1rem auto 0.85rem !important;
-    width: calc(100% - 1.5rem) !important;
-  }
+    body #app footer.store-footer>span.line {
+        margin: 1rem auto 0.85rem !important;
+        width: calc(100% - 1.5rem) !important;
+    }
 
-  body #app footer.store-footer .footer-foot {
-    gap: 0.55rem !important;
-    padding-inline: 0.75rem !important;
-  }
+    body #app footer.store-footer .footer-foot {
+        gap: 0.55rem !important;
+        padding-inline: 0.75rem !important;
+    }
 
-  body #app footer.store-footer salla-payments,
-  body #app footer.store-footer .s-payments-list {
-    display: flex !important;
-    flex-wrap: nowrap !important;
-    justify-content: center !important;
-    align-items: center !important;
-    gap: 0.25rem !important;
-  }
+    body #app footer.store-footer salla-payments,
+    body #app footer.store-footer .s-payments-list {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 0.25rem !important;
+    }
 
-  body #app footer.store-footer .s-payments-list-item {
-    width: clamp(1.95rem, 9.5vw, 2.45rem) !important;
-    height: clamp(1.35rem, 6.2vw, 1.68rem) !important;
-    padding: 0.18rem !important;
-    border-radius: 5px !important;
-  }
+    body #app footer.store-footer .s-payments-list-item {
+        width: clamp(1.95rem, 9.5vw, 2.45rem) !important;
+        height: clamp(1.35rem, 6.2vw, 1.68rem) !important;
+        padding: 0.18rem !important;
+        border-radius: 5px !important;
+    }
 
-  body #app footer.store-footer .footer-foot > span {
-    font-size: 0.74rem !important;
-  }
+    body #app footer.store-footer .footer-foot>span {
+        font-size: 0.74rem !important;
+    }
 }
 
 
@@ -1312,57 +1315,57 @@ salla-contacts.s-contacts.hydrated {
 
 
 body #app header.store-header #mainnav {
-  background: transparent !important;
-  box-shadow: none !important;
-  min-height: 68px !important;
-  padding: 6px 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    min-height: 68px !important;
+    padding: 6px 0 !important;
 }
 
 body #app header.store-header #mainnav .inner::after {
-  content: none !important;
-  display: none !important;
+    content: none !important;
+    display: none !important;
 }
 
 body #app header.store-header #mainnav .inner {
-  width: calc(100% - 16px) !important;
-  max-width: 1260px !important;
-  margin: 4px auto !important;
-  border-radius: 9999px !important;
-  background: rgba(255, 255, 255, 0.94) !important;
-  backdrop-filter: blur(12px) !important;
-  -webkit-backdrop-filter: blur(12px) !important;
-  border: 1.5px solid rgba(72, 99, 94, 0.55) !important;
-  box-shadow: 0 6px 22px rgba(38, 59, 53, 0.11), 0 1px 3px rgba(0, 0, 0, 0.04) !important;
-  transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease !important;
+    width: calc(100% - 16px) !important;
+    max-width: 1260px !important;
+    margin: 4px auto !important;
+    border-radius: 9999px !important;
+    background: rgba(255, 255, 255, 0.94) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1.5px solid rgba(72, 99, 94, 0.55) !important;
+    box-shadow: 0 6px 22px rgba(38, 59, 53, 0.11), 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+    transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease !important;
 }
 
 html.dark body #app header.store-header #mainnav .inner {
-  background: rgba(14, 24, 22, 0.92) !important;
-  border-color: rgba(143, 181, 172, 0.5) !important;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+    background: rgba(14, 24, 22, 0.92) !important;
+    border-color: rgba(143, 181, 172, 0.5) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
 }
 
-body #app header.store-header #mainnav .inner > .container {
-  padding-inline: 10px !important;
-  max-width: 100% !important;
+body #app header.store-header #mainnav .inner>.container {
+    padding-inline: 10px !important;
+    max-width: 100% !important;
 }
 
 body #app header.store-header #mainnav .header-inner-wrapper {
-  --header-icons-gap: 0.35rem;
-  padding-top: 6px !important;
-  padding-bottom: 6px !important;
-  min-height: 52px !important;
-  align-items: center !important;
-  gap: 6px !important;
+    --header-icons-gap: 0.35rem;
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+    min-height: 52px !important;
+    align-items: center !important;
+    gap: 6px !important;
 }
 
 body #app header.store-header #mainnav .navbar-brand img.main-logo,
 body #app header.store-header #mainnav .navbar-brand img.merge-mode-logo {
-  height: 38px !important;
-  max-height: 38px !important;
-  max-width: 92px !important;
-  width: auto !important;
-  object-fit: contain !important;
+    height: 38px !important;
+    max-height: 38px !important;
+    max-width: 92px !important;
+    width: auto !important;
+    object-fit: contain !important;
 }
 
 body #app header.store-header #mainnav .mburger,
@@ -1370,21 +1373,21 @@ body #app header.store-header #mainnav .dm-toggler,
 body #app header.store-header #mainnav .search-btn,
 body #app header.store-header #mainnav .header-loc-btn,
 body #app header.store-header #mainnav .header-signInBtn,
-body #app header.store-header #mainnav .cart-sum-icon{
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 32px !important;
-  min-width: 32px !important;
-  height: 32px !important;
-  min-height: 32px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border-radius: 9999px !important;
-  background-color: rgba(91, 117, 113, 0.09) !important;
-  color: #263b35 !important;
-  transition: transform 0.2s ease, background-color 0.2s ease, opacity 0.2s ease !important;
-  will-change: transform;
+body #app header.store-header #mainnav .cart-sum-icon {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 32px !important;
+    min-width: 32px !important;
+    height: 32px !important;
+    min-height: 32px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border-radius: 9999px !important;
+    background-color: rgba(91, 117, 113, 0.09) !important;
+    color: #263b35 !important;
+    transition: transform 0.2s ease, background-color 0.2s ease, opacity 0.2s ease !important;
+    will-change: transform;
 }
 
 html.dark body #app header.store-header #mainnav .mburger,
@@ -1394,32 +1397,33 @@ html.dark body #app header.store-header #mainnav .header-loc-btn,
 html.dark body #app header.store-header #mainnav .header-signInBtn,
 html.dark body #app header.store-header #mainnav .cart-sum-icon,
 html.dark body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] {
-  background-color: rgba(255, 255, 255, 0.1) !important;
-  color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
 }
 
 @media (hover: hover) and (pointer: fine) {
-  body #app header.store-header #mainnav .mburger:hover,
-  body #app header.store-header #mainnav .dm-toggler:hover,
-  body #app header.store-header #mainnav .search-btn:hover,
-  body #app header.store-header #mainnav .header-loc-btn:hover,
-  body #app header.store-header #mainnav .header-signInBtn:hover,
-  body #app header.store-header #mainnav .aali-header-cart-cls:hover .cart-sum-icon,
-  body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"]:hover {
-    background-color: rgba(91, 117, 113, 0.18) !important;
-    transform: translateY(-1px) !important;
-    opacity: 1 !important;
-  }
 
-  html.dark body #app header.store-header #mainnav .mburger:hover,
-  html.dark body #app header.store-header #mainnav .dm-toggler:hover,
-  html.dark body #app header.store-header #mainnav .search-btn:hover,
-  html.dark body #app header.store-header #mainnav .header-loc-btn:hover,
-  html.dark body #app header.store-header #mainnav .header-signInBtn:hover,
-  html.dark body #app header.store-header #mainnav .aali-header-cart-cls:hover .cart-sum-icon,
-  html.dark body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"]:hover {
-    background-color: rgba(255, 255, 255, 0.2) !important;
-  }
+    body #app header.store-header #mainnav .mburger:hover,
+    body #app header.store-header #mainnav .dm-toggler:hover,
+    body #app header.store-header #mainnav .search-btn:hover,
+    body #app header.store-header #mainnav .header-loc-btn:hover,
+    body #app header.store-header #mainnav .header-signInBtn:hover,
+    body #app header.store-header #mainnav .aali-header-cart-cls:hover .cart-sum-icon,
+    body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"]:hover {
+        background-color: rgba(91, 117, 113, 0.18) !important;
+        transform: translateY(-1px) !important;
+        opacity: 1 !important;
+    }
+
+    html.dark body #app header.store-header #mainnav .mburger:hover,
+    html.dark body #app header.store-header #mainnav .dm-toggler:hover,
+    html.dark body #app header.store-header #mainnav .search-btn:hover,
+    html.dark body #app header.store-header #mainnav .header-loc-btn:hover,
+    html.dark body #app header.store-header #mainnav .header-signInBtn:hover,
+    html.dark body #app header.store-header #mainnav .aali-header-cart-cls:hover .cart-sum-icon,
+    html.dark body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"]:hover {
+        background-color: rgba(255, 255, 255, 0.2) !important;
+    }
 }
 
 body #app header.store-header #mainnav .header-icon svg,
@@ -1427,153 +1431,154 @@ body #app header.store-header #mainnav .header-menu-icon svg,
 body #app header.store-header #mainnav .cart-sum-icon svg,
 body #app header.store-header #mainnav .header-signInBtn svg,
 body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] svg {
-  width: 17px !important;
-  height: 17px !important;
+    width: 17px !important;
+    height: 17px !important;
 }
 
 body #app header.store-header #mainnav .s-user-menu-trigger-avatar {
-  width: 32px !important;
-  height: 32px !important;
+    width: 32px !important;
+    height: 32px !important;
 }
 
 body #app header.store-header #mainnav .aali-header-cart-cls .s-cart-summary-count {
-  top: -3px !important;
-  right: -3px !important;
-  left: auto !important;
-  width: 17px !important;
-  min-width: 17px !important;
-  height: 17px !important;
-  font-size: 0.62rem !important;
-  line-height: 1 !important;
-  border: 1.5px solid #ffffff !important;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.16) !important;
+    top: -3px !important;
+    right: -3px !important;
+    left: auto !important;
+    width: 17px !important;
+    min-width: 17px !important;
+    height: 17px !important;
+    font-size: 0.62rem !important;
+    line-height: 1 !important;
+    border: 1.5px solid #ffffff !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.16) !important;
 }
 
 html.dark body #app header.store-header #mainnav .aali-header-cart-cls .s-cart-summary-count {
-  border-color: #0e1816 !important;
+    border-color: #0e1816 !important;
 }
 
 @media (max-width: 380px) {
-  body #app header.store-header #mainnav .header-inner-wrapper {
-    --header-icons-gap: 0.25rem;
-  }
+    body #app header.store-header #mainnav .header-inner-wrapper {
+        --header-icons-gap: 0.25rem;
+    }
 
-  body #app header.store-header #mainnav .navbar-brand img.main-logo,
-  body #app header.store-header #mainnav .navbar-brand img.merge-mode-logo {
-    height: 34px !important;
-    max-height: 34px !important;
-    max-width: 80px !important;
-  }
+    body #app header.store-header #mainnav .navbar-brand img.main-logo,
+    body #app header.store-header #mainnav .navbar-brand img.merge-mode-logo {
+        height: 34px !important;
+        max-height: 34px !important;
+        max-width: 80px !important;
+    }
 
-  body #app header.store-header #mainnav .mburger,
-  body #app header.store-header #mainnav .dm-toggler,
-  body #app header.store-header #mainnav .search-btn,
-  body #app header.store-header #mainnav .header-loc-btn,
-  body #app header.store-header #mainnav .header-signInBtn,
-  body #app header.store-header #mainnav .cart-sum-icon,
-  body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] {
-    width: 29px !important;
-    min-width: 29px !important;
-    height: 29px !important;
-    min-height: 29px !important;
-  }
+    body #app header.store-header #mainnav .mburger,
+    body #app header.store-header #mainnav .dm-toggler,
+    body #app header.store-header #mainnav .search-btn,
+    body #app header.store-header #mainnav .header-loc-btn,
+    body #app header.store-header #mainnav .header-signInBtn,
+    body #app header.store-header #mainnav .cart-sum-icon,
+    body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] {
+        width: 29px !important;
+        min-width: 29px !important;
+        height: 29px !important;
+        min-height: 29px !important;
+    }
 
-  body #app header.store-header #mainnav .header-icon svg,
-  body #app header.store-header #mainnav .header-menu-icon svg,
-  body #app header.store-header #mainnav .cart-sum-icon svg,
-  body #app header.store-header #mainnav .header-signInBtn svg,
-  body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] svg {
-    width: 15px !important;
-    height: 15px !important;
-  }
+    body #app header.store-header #mainnav .header-icon svg,
+    body #app header.store-header #mainnav .header-menu-icon svg,
+    body #app header.store-header #mainnav .cart-sum-icon svg,
+    body #app header.store-header #mainnav .header-signInBtn svg,
+    body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] svg {
+        width: 15px !important;
+        height: 15px !important;
+    }
 }
 
 @media (min-width: 640px) {
-  body #app header.store-header #mainnav .inner {
-    width: calc(100% - 24px) !important;
-  }
+    body #app header.store-header #mainnav .inner {
+        width: calc(100% - 24px) !important;
+    }
 
-  body #app header.store-header #mainnav .inner > .container {
-    padding-inline: 18px !important;
-  }
+    body #app header.store-header #mainnav .inner>.container {
+        padding-inline: 18px !important;
+    }
 
-  body #app header.store-header #mainnav .header-inner-wrapper {
-    --header-icons-gap: 0.5rem;
-  }
+    body #app header.store-header #mainnav .header-inner-wrapper {
+        --header-icons-gap: 0.5rem;
+    }
 
-  body #app header.store-header #mainnav .navbar-brand img.main-logo,
-  body #app header.store-header #mainnav .navbar-brand img.merge-mode-logo {
-    height: 44px !important;
-    max-height: 44px !important;
-    max-width: 120px !important;
-  }
+    body #app header.store-header #mainnav .navbar-brand img.main-logo,
+    body #app header.store-header #mainnav .navbar-brand img.merge-mode-logo {
+        height: 44px !important;
+        max-height: 44px !important;
+        max-width: 120px !important;
+    }
 
-  body #app header.store-header #mainnav .mburger,
-  body #app header.store-header #mainnav .dm-toggler,
-  body #app header.store-header #mainnav .search-btn,
-  body #app header.store-header #mainnav .header-loc-btn,
-  body #app header.store-header #mainnav .header-signInBtn,
-  body #app header.store-header #mainnav .cart-sum-icon,
-  body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] {
-    width: 36px !important;
-    min-width: 36px !important;
-    height: 36px !important;
-    min-height: 36px !important;
-  }
+    body #app header.store-header #mainnav .mburger,
+    body #app header.store-header #mainnav .dm-toggler,
+    body #app header.store-header #mainnav .search-btn,
+    body #app header.store-header #mainnav .header-loc-btn,
+    body #app header.store-header #mainnav .header-signInBtn,
+    body #app header.store-header #mainnav .cart-sum-icon,
+    body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] {
+        width: 36px !important;
+        min-width: 36px !important;
+        height: 36px !important;
+        min-height: 36px !important;
+    }
 }
 
 @media (min-width: 1024px) {
-  body #app header.store-header #mainnav .inner {
-    width: calc(100% - 32px) !important;
-  }
+    body #app header.store-header #mainnav .inner {
+        width: calc(100% - 32px) !important;
+    }
 
-  body #app header.store-header #mainnav .inner > .container {
-    padding-inline: 24px !important;
-  }
+    body #app header.store-header #mainnav .inner>.container {
+        padding-inline: 24px !important;
+    }
 
-  body #app header.store-header #mainnav .header-inner-wrapper {
-    --header-icons-gap: 0.6rem;
-    min-height: 58px !important;
-  }
+    body #app header.store-header #mainnav .header-inner-wrapper {
+        --header-icons-gap: 0.6rem;
+        min-height: 58px !important;
+    }
 
-  body #app header.store-header #mainnav .navbar-brand img.main-logo,
-  body #app header.store-header #mainnav .navbar-brand img.merge-mode-logo {
-    height: 48px !important;
-    max-height: 48px !important;
-    max-width: 145px !important;
-  }
+    body #app header.store-header #mainnav .navbar-brand img.main-logo,
+    body #app header.store-header #mainnav .navbar-brand img.merge-mode-logo {
+        height: 48px !important;
+        max-height: 48px !important;
+        max-width: 145px !important;
+    }
 
-  body #app header.store-header #mainnav .mburger,
-  body #app header.store-header #mainnav .dm-toggler,
-  body #app header.store-header #mainnav .search-btn,
-  body #app header.store-header #mainnav .header-loc-btn,
-  body #app header.store-header #mainnav .header-signInBtn,
-  body #app header.store-header #mainnav .cart-sum-icon,
-  body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] {
-    width: 38px !important;
-    min-width: 38px !important;
-    height: 38px !important;
-    min-height: 38px !important;
-  }
+    body #app header.store-header #mainnav .mburger,
+    body #app header.store-header #mainnav .dm-toggler,
+    body #app header.store-header #mainnav .search-btn,
+    body #app header.store-header #mainnav .header-loc-btn,
+    body #app header.store-header #mainnav .header-signInBtn,
+    body #app header.store-header #mainnav .cart-sum-icon,
+    body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] {
+        width: 38px !important;
+        min-width: 38px !important;
+        height: 38px !important;
+        min-height: 38px !important;
+    }
 
-  body #app header.store-header #mainnav .header-icon svg,
-  body #app header.store-header #mainnav .header-menu-icon svg,
-  body #app header.store-header #mainnav .cart-sum-icon svg,
-  body #app header.store-header #mainnav .header-signInBtn svg,
-  body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] svg {
-    width: 19px !important;
-    height: 19px !important;
-  }
+    body #app header.store-header #mainnav .header-icon svg,
+    body #app header.store-header #mainnav .header-menu-icon svg,
+    body #app header.store-header #mainnav .cart-sum-icon svg,
+    body #app header.store-header #mainnav .header-signInBtn svg,
+    body #app header.store-header #mainnav [data-external-guest-wishlist-btn="1"] svg {
+        width: 19px !important;
+        height: 19px !important;
+    }
 }
 
 
 
 #app .mobile-nav {
-    border-top-left-radius: var(--radius,.5rem);
-    border-top-right-radius: var(--radius,.5rem);
-    background-color: var(--bg-color,#221222);
-    color: var(--text-color,#fff);
-    transition: all .5s;    background-color: var(--color-primary);
+    border-top-left-radius: var(--radius, .5rem);
+    border-top-right-radius: var(--radius, .5rem);
+    background-color: var(--bg-color, #221222);
+    color: var(--text-color, #fff);
+    transition: all .5s;
+    background-color: var(--color-primary);
 }
 
 
@@ -1582,96 +1587,96 @@ html.dark body #app header.store-header #mainnav .aali-header-cart-cls .s-cart-s
 
 
 #app header.store-header #mainnav.main-nav-container {
-  min-height: 68px !important;
+    min-height: 68px !important;
 }
 
 #app header.store-header #mainnav .inner::after {
-  top: 4px !important;
-  bottom: 4px !important;
-  left: 8px !important;
-  right: 8px !important;
+    top: 4px !important;
+    bottom: 4px !important;
+    left: 8px !important;
+    right: 8px !important;
 }
 
 #app header.store-header #mainnav .header-inner-wrapper {
-  display: grid !important;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
-  align-items: center !important;
-  column-gap: 6px !important;
-  min-height: 68px !important;
-  padding: 6px 12px !important;
-  --header-icons-gap: 5px;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
+    align-items: center !important;
+    column-gap: 6px !important;
+    min-height: 68px !important;
+    padding: 6px 12px !important;
+    --header-icons-gap: 5px;
 }
 
 #app header.store-header #mainnav .header-innerRight,
 #app header.store-header #mainnav .header-innerLeft {
-  position: relative !important;
-  z-index: 3 !important;
-  display: flex !important;
-  align-items: center !important;
-  width: 100% !important;
-  min-width: 0 !important;
+    position: relative !important;
+    z-index: 3 !important;
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+    min-width: 0 !important;
 }
 
 #app header.store-header #mainnav .header-innerRight {
-  justify-content: flex-start !important;
+    justify-content: flex-start !important;
 }
 
 #app header.store-header #mainnav .header-innerLeft {
-  justify-content: flex-end !important;
-  gap: var(--header-icons-gap) !important;
+    justify-content: flex-end !important;
+    gap: var(--header-icons-gap) !important;
 }
 
 #app header.store-header #mainnav .header-innerRight-icons {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: flex-start !important;
-  gap: var(--header-icons-gap) !important;
-  flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: var(--header-icons-gap) !important;
+    flex: 0 0 auto !important;
 }
 
-#app header.store-header #mainnav .header-innerLeft > div,
-#app header.store-header #mainnav .header-innerLeft > .header-buttons.menu-btn-currency,
-#app header.store-header #mainnav .header-innerLeft > div:has(> salla-user-menu) {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: var(--header-icons-gap) !important;
-  flex: 0 0 auto !important;
-  width: auto !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
+#app header.store-header #mainnav .header-innerLeft>div,
+#app header.store-header #mainnav .header-innerLeft>.header-buttons.menu-btn-currency,
+#app header.store-header #mainnav .header-innerLeft>div:has(> salla-user-menu) {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: var(--header-icons-gap) !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
 }
 
 body.hide-user-header #app header.store-header #mainnav .header-innerLeft salla-user-menu.aali-header-user,
 #app header.store-header #mainnav .header-innerLeft salla-user-menu.aali-header-user {
-  width: auto !important;
-  min-width: 0 !important;
-  height: auto !important;
-  min-height: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  flex: 0 0 auto !important;
-  pointer-events: auto !important;
-  overflow: visible !important;
+    width: auto !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 auto !important;
+    pointer-events: auto !important;
+    overflow: visible !important;
 }
 
 #app header.store-header #mainnav .aali-header-cart-cls,
 #app header.store-header #mainnav .aali-header-cart-cls .s-cart-summary-wrapper {
-  position: relative !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  flex: 0 0 auto !important;
-  width: auto !important;
-  min-width: 32px !important;
-  height: 32px !important;
-  min-height: 32px !important;
-  margin: 0 !important;
-  padding: 0 !important;
+    position: relative !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 32px !important;
+    height: 32px !important;
+    min-height: 32px !important;
+    margin: 0 !important;
+    padding: 0 !important;
 }
 
 #app header.store-header #mainnav .header-innerRight-icons .mburger,
@@ -1685,236 +1690,246 @@ body.hide-user-header #app header.store-header #mainnav .header-innerLeft salla-
 #app header.store-header #mainnav .header-innerLeft [data-external-guest-wishlist-btn],
 #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger,
 #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger-avatar {
-  position: relative !important;
-  flex: 0 0 auto !important;
-  width: 32px !important;
-  min-width: 32px !important;
-  height: 32px !important;
-  min-height: 32px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  inset: auto !important;
-  border-radius: 9999px !important;
-  align-items: center !important;
-  justify-content: center !important;
-  box-sizing: border-box !important;
+    position: relative !important;
+    flex: 0 0 auto !important;
+    width: 32px !important;
+    min-width: 32px !important;
+    height: 32px !important;
+    min-height: 32px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    inset: auto !important;
+    border-radius: 9999px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
 }
 
 #app header.store-header #mainnav .header-innerRight-icons .mburger .header-menu-icon {
-  width: 100% !important;
-  height: 100% !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
+    width: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
 }
 
- 
+
 
 #app header.store-header #mainnav .header-innerRight-icons svg,
 #app header.store-header #mainnav .header-innerLeft svg {
-  width: 18px !important;
-  height: 18px !important;
-  margin: 0 !important;
-  flex-shrink: 0 !important;
+    width: 18px !important;
+    height: 18px !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important;
 }
 
 #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls .s-cart-summary-count {
-  top: -3px !important;
-  right: -3px !important;
-  left: auto !important;
-  z-index: 2 !important;
-  pointer-events: none !important;
+    top: -3px !important;
+    right: -3px !important;
+    left: auto !important;
+    z-index: 2 !important;
+    pointer-events: none !important;
 }
 
 #app header.store-header #mainnav .header-logo-wrapper {
-  position: relative !important;
-  z-index: 2 !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  overflow: visible !important;
+    position: relative !important;
+    z-index: 2 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: visible !important;
 }
 
 #app header.store-header #mainnav .header-logo-wrapper .navbar-brand {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  overflow: visible !important;
-  margin: 0 !important;
-  padding: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
 }
 
 #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
-  width: auto !important;
-  height: 60px !important;
-  max-height: 60px !important;
-  max-width: 24vw !important;
-  object-fit: contain !important;
-  transform: scale(1.26) !important;
-  transform-origin: center !important;
-  will-change: transform;
+    width: auto !important;
+    height: 60px !important;
+    max-height: 60px !important;
+    max-width: 24vw !important;
+    object-fit: contain !important;
+    transform: scale(1.26) !important;
+    transform-origin: center !important;
+    will-change: transform;
 }
 
 .dark #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
-  height: 52px !important;
-  max-height: 52px !important;
-  transform: scale(1.2) !important;
+    height: 52px !important;
+    max-height: 52px !important;
+    transform: scale(1.2) !important;
 }
 
 #app header.store-header #mainnav.fixed-pinned,
 #app header.store-header #mainnav.fixed-pinned .header-inner-wrapper {
-  min-height: 60px !important;
+    min-height: 60px !important;
 }
 
 #app header.store-header #mainnav.fixed-pinned .header-logo-wrapper .navbar-brand img.main-logo {
-  width: auto !important;
-  height: 46px !important;
-  max-height: 46px !important;
-  max-width: 24vw !important;
-  object-fit: contain !important;
-  transform: scale(1.16) !important;
-  transform-origin: center !important;
-  will-change: transform;
+    width: auto !important;
+    height: 46px !important;
+    max-height: 46px !important;
+    max-width: 24vw !important;
+    object-fit: contain !important;
+    transform: scale(1.16) !important;
+    transform-origin: center !important;
+    will-change: transform;
 }
 
 @media (max-width: 390px) {
-  #app header.store-header #mainnav .header-inner-wrapper {
-    column-gap: 4px !important;
-    padding: 6px 10px !important;
-    --header-icons-gap: 4px;
-  }
+    #app header.store-header #mainnav .header-inner-wrapper {
+        column-gap: 4px !important;
+        padding: 6px 10px !important;
+        --header-icons-gap: 4px;
+    }
 
-  #app header.store-header #mainnav .aali-header-cart-cls,
-  #app header.store-header #mainnav .aali-header-cart-cls .s-cart-summary-wrapper {
-    min-width: 30px !important;
-    height: 30px !important;
-    min-height: 30px !important;
-  }
+    #app header.store-header #mainnav .aali-header-cart-cls,
+    #app header.store-header #mainnav .aali-header-cart-cls .s-cart-summary-wrapper {
+        min-width: 30px !important;
+        height: 30px !important;
+        min-height: 30px !important;
+    }
 
-  #app header.store-header #mainnav .header-innerRight-icons .mburger,
-  #app header.store-header #mainnav .header-innerRight-icons .dm-toggler,
-  #app header.store-header #mainnav .header-innerRight-icons .search-btn.hdr-srch,
-  #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls #s-cart-icon,
-  #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls .cart-sum-icon,
-  #app header.store-header #mainnav .header-innerLeft .header-loc-btn,
-  #app header.store-header #mainnav .header-innerLeft .header-signInBtn,
-  #app header.store-header #mainnav .header-innerLeft .s-user-menu-login-btn,
-  #app header.store-header #mainnav .header-innerLeft [data-external-guest-wishlist-btn],
-  #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger,
-  #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger-avatar {
-    width: 30px !important;
-    min-width: 30px !important;
-    height: 30px !important;
-    min-height: 30px !important;
-  }
+    #app header.store-header #mainnav .header-innerRight-icons .mburger,
+    #app header.store-header #mainnav .header-innerRight-icons .dm-toggler,
+    #app header.store-header #mainnav .header-innerRight-icons .search-btn.hdr-srch,
+    #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls #s-cart-icon,
+    #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls .cart-sum-icon,
+    #app header.store-header #mainnav .header-innerLeft .header-loc-btn,
+    #app header.store-header #mainnav .header-innerLeft .header-signInBtn,
+    #app header.store-header #mainnav .header-innerLeft .s-user-menu-login-btn,
+    #app header.store-header #mainnav .header-innerLeft [data-external-guest-wishlist-btn],
+    #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger,
+    #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger-avatar {
+        width: 30px !important;
+        min-width: 30px !important;
+        height: 30px !important;
+        min-height: 30px !important;
+    }
 
-  #app header.store-header #mainnav .header-innerRight-icons svg,
-  #app header.store-header #mainnav .header-innerLeft svg {
-    width: 16px !important;
-    height: 16px !important;
-  }
+    #app header.store-header #mainnav .header-innerRight-icons svg,
+    #app header.store-header #mainnav .header-innerLeft svg {
+        width: 16px !important;
+        height: 16px !important;
+    }
 
-  #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
-    max-width: 90px !important;
-    height: 56px !important;
-    max-height: 56px !important;
-    transform: scale(1.24) !important;
-  }
+    #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
+        max-width: 90px !important;
+        height: 56px !important;
+        max-height: 56px !important;
+        transform: scale(1.24) !important;
+    }
 }
 
 @media (min-width: 640px) {
-  #app header.store-header #mainnav.main-nav-container,
-  #app header.store-header #mainnav .header-inner-wrapper {
-    min-height: 76px !important;
-  }
 
-  #app header.store-header #mainnav .header-inner-wrapper {
-    padding: 8px 18px !important;
-    --header-icons-gap: 8px;
-  }
+    #app header.store-header #mainnav.main-nav-container,
+    #app header.store-header #mainnav .header-inner-wrapper {
+        min-height: 76px !important;
+    }
 
-  #app header.store-header #mainnav .aali-header-cart-cls,
-  #app header.store-header #mainnav .aali-header-cart-cls .s-cart-summary-wrapper {
-    min-width: 36px !important;
-    height: 36px !important;
-    min-height: 36px !important;
-  }
+    #app header.store-header #mainnav .header-inner-wrapper {
+        padding: 8px 18px !important;
+        --header-icons-gap: 8px;
+    }
 
-  #app header.store-header #mainnav .header-innerRight-icons .mburger,
-  #app header.store-header #mainnav .header-innerRight-icons .dm-toggler,
-  #app header.store-header #mainnav .header-innerRight-icons .search-btn.hdr-srch,
-  #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls #s-cart-icon,
-  #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls .cart-sum-icon,
-  #app header.store-header #mainnav .header-innerLeft .header-loc-btn,
-  #app header.store-header #mainnav .header-innerLeft .header-signInBtn,
-  #app header.store-header #mainnav .header-innerLeft .s-user-menu-login-btn,
-  #app header.store-header #mainnav .header-innerLeft [data-external-guest-wishlist-btn],
-  #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger,
-  #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger-avatar {
-    width: 36px !important;
-    min-width: 36px !important;
-    height: 36px !important;
-    min-height: 36px !important;
-  }
+    #app header.store-header #mainnav .aali-header-cart-cls,
+    #app header.store-header #mainnav .aali-header-cart-cls .s-cart-summary-wrapper {
+        min-width: 36px !important;
+        height: 36px !important;
+        min-height: 36px !important;
+    }
 
-  #app header.store-header #mainnav .header-innerRight-icons svg,
-  #app header.store-header #mainnav .header-innerLeft svg {
-    width: 20px !important;
-    height: 20px !important;
-  }
+    #app header.store-header #mainnav .header-innerRight-icons .mburger,
+    #app header.store-header #mainnav .header-innerRight-icons .dm-toggler,
+    #app header.store-header #mainnav .header-innerRight-icons .search-btn.hdr-srch,
+    #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls #s-cart-icon,
+    #app header.store-header #mainnav .header-innerLeft .aali-header-cart-cls .cart-sum-icon,
+    #app header.store-header #mainnav .header-innerLeft .header-loc-btn,
+    #app header.store-header #mainnav .header-innerLeft .header-signInBtn,
+    #app header.store-header #mainnav .header-innerLeft .s-user-menu-login-btn,
+    #app header.store-header #mainnav .header-innerLeft [data-external-guest-wishlist-btn],
+    #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger,
+    #app header.store-header #mainnav .header-innerLeft .s-user-menu-trigger-avatar {
+        width: 36px !important;
+        min-width: 36px !important;
+        height: 36px !important;
+        min-height: 36px !important;
+    }
 
-  #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
-    height: 62px !important;
-    max-height: 62px !important;
-    max-width: 170px !important;
-    transform: scale(1.24) !important;
-  }
+    #app header.store-header #mainnav .header-innerRight-icons svg,
+    #app header.store-header #mainnav .header-innerLeft svg {
+        width: 20px !important;
+        height: 20px !important;
+    }
 
-  #app header.store-header #mainnav.fixed-pinned .header-logo-wrapper .navbar-brand img.main-logo {
-    max-width: 150px !important;
-  }
+    #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
+        height: 62px !important;
+        max-height: 62px !important;
+        max-width: 170px !important;
+        transform: scale(1.24) !important;
+    }
+
+    #app header.store-header #mainnav.fixed-pinned .header-logo-wrapper .navbar-brand img.main-logo {
+        max-width: 150px !important;
+    }
 }
 
 @media (min-width: 1024px) {
-  #app header.store-header #mainnav.main-nav-container,
-  #app header.store-header #mainnav .header-inner-wrapper {
-    min-height: 82px !important;
-  }
 
-  #app header.store-header #mainnav .header-inner-wrapper {
-    padding: 8px 22px !important;
-    --header-icons-gap: 10px;
-  }
+    #app header.store-header #mainnav.main-nav-container,
+    #app header.store-header #mainnav .header-inner-wrapper {
+        min-height: 82px !important;
+    }
 
-  #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
-    height: 66px !important;
-    max-height: 66px !important;
-    max-width: 200px !important;
-    transform: scale(1.22) !important;
-  }
+    #app header.store-header #mainnav .header-inner-wrapper {
+        padding: 8px 22px !important;
+        --header-icons-gap: 10px;
+    }
+
+    #app header.store-header #mainnav:not(.fixed-pinned) .header-logo-wrapper .navbar-brand img.main-logo {
+        height: 66px !important;
+        max-height: 66px !important;
+        max-width: 200px !important;
+        transform: scale(1.22) !important;
+    }
 }
 
-html body:not(.is_guest) #app #mainnav salla-user-menu > button[slot="login-btn"],
-html #app #mainnav salla-user-menu:has(#trigger-slot) > button[slot="login-btn"] {
-  display: none !important;
-}/* رفع طبقة الهيدر الرئيسي وقائمة الحساب فوق شريط الأقسام والبانرات */
+html body:not(.is_guest) #app #mainnav salla-user-menu>button[slot="login-btn"],
+html #app #mainnav salla-user-menu:has(#trigger-slot)>button[slot="login-btn"] {
+    display: none !important;
+}
+
+/* رفع طبقة الهيدر الرئيسي وقائمة الحساب فوق شريط الأقسام والبانرات */
 header.store-header {
-  position: relative;
-  z-index: 45;
+    position: relative;
+    z-index: 45;
 }
 
 header.store-header #mainnav {
-  position: relative;
-  z-index: 42;
+    position: relative;
+    z-index: 42;
 }
 
 header.store-header:has(.s-user-menu-toggler.opened),
 header.store-header #mainnav:has(.s-user-menu-toggler.opened),
-header.store-header #mainnav > .inner:has(.s-user-menu-toggler.opened),
+header.store-header #mainnav>.inner:has(.s-user-menu-toggler.opened),
 header.store-header .s-user-menu-relative-dropdown:has(.s-user-menu-toggler.opened) {
-  z-index: 99 !important;
+    z-index: 99 !important;
 }
 
 header.store-header .s-user-menu-toggler.opened .s-user-menu-dropdown {
-  z-index: 100 !important;
+    z-index: 100 !important;
+}
+
+#mobile-nav .mobile-nav--item span.text-xs,
+#mobile-nav .s-cart-summary-total,
+#mobile-nav .s-cart-summary-count {
+    font-weight: 900 !important;
 }
