@@ -18,14 +18,14 @@
         { 
             id: "1245680239", 
             name: "توزيعات اوڤ", 
-            price: "199", 
+            price: "173.04", 
             before_price: "", 
             image: "https://cdn.salla.sa/PdEOwq/a2254331-93e5-4825-9a23-c47af7f21e60-1000x1000-ohbPIVSLBzvP2K2VIepMkd5htO1PM1Gn4uDOCPgf.jpg" 
         },
         { 
             id: "1677469918", 
             name: "SIGNATURE", 
-            price: "180", 
+            price: "156.52", 
             before_price: "", 
             image: "https://cdn.salla.sa/PdEOwq/df06e03c-af31-42d7-8d74-e3c98b62f77d-1000x1000-YaDJbHoxybs3lIzSAHJdHdrHnUgT558PbwgkSS7C.jpg" 
         },
