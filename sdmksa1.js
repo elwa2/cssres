@@ -1,11 +1,3 @@
-/* ================== JS ================== */
-var script = document.createElement('script');
-script.src = 'https://raw.githack.com/11/cssres/main/sdmksa1.js';
-script.type = 'text/javascript';
-document.head.appendChild(script);
-
-/* --------------------------------------- */
-
 /* ===== CSS من داخل الجافا فقط ===== */
 var cssOnly = document.createElement('style');
 cssOnly.type = 'text/css';
@@ -13,11 +5,6 @@ cssOnly.textContent = '@import url("https://raw.githack.com/elwa2/cssres/main/sd
 document.head.appendChild(cssOnly);
 
 
-
-
-
-
- 
 
 
 
@@ -276,46 +263,98 @@ document.head.appendChild(cssOnly);
     }
   };
 
+  
+
+
+
+
+
+
   const setupMobileNav = () => {
-    const navContainer = document.getElementById('mobile-nav');
-    if (!navContainer || navContainer.querySelector('.mob-categories')) return;
+  const navContainer = document.getElementById('mobile-nav');
+  if (!navContainer || navContainer.querySelector('.mob-categories')) return;
 
-    const homeItem = navContainer.querySelector('.mob-home');
-    const cartItem = navContainer.querySelector('.mob-cart');
-    const userItem = navContainer.querySelector('.mob-user, .mob-login');
-    const searchItem = navContainer.querySelector('.mob-srch');
+  const homeItem = navContainer.querySelector('.mob-home');
+  const cartItem = navContainer.querySelector('.mob-cart');
+  const userItem = navContainer.querySelector('.mob-user, .mob-login');
+  const searchItem = navContainer.querySelector('.mob-srch');
 
-    const categoriesItem = document.createElement('li');
-    categoriesItem.className = 'mob-n-li mob-categories px-1 py-1';
+  const categoriesItem = document.createElement('li');
+  categoriesItem.className = 'mob-n-li mob-categories px-1 py-1';
 
-    const catLink = document.createElement('a');
-    catLink.href = '#mobile-menu';
-    catLink.className = 'mobile-nav--item mburger mburger--collapse';
-    catLink.setAttribute('aria-label', 'فتح القائمة');
+  const catBtn = document.createElement('button');
+  catBtn.type = 'button';
+  catBtn.className = 'mobile-nav--item';
+  catBtn.setAttribute('aria-label', 'فتح القائمة');
 
-    const catIcon = document.createElement('i');
-    catIcon.className = 'sicon-list';
+  const catIcon = document.createElement('i');
+  catIcon.className = 'sicon-list';
+  catIcon.setAttribute('aria-hidden', 'true');
 
-    const catLabel = document.createElement('span');
-    catLabel.className = 'text-xs';
-    catLabel.textContent = 'الأقسام';
+  const catLabel = document.createElement('span');
+  catLabel.className = 'text-xs';
+  catLabel.textContent = 'الأقسام';
 
-    catLink.appendChild(catIcon);
-    catLink.appendChild(catLabel);
-    categoriesItem.appendChild(catLink);
+  catBtn.appendChild(catIcon);
+  catBtn.appendChild(catLabel);
+  categoriesItem.appendChild(catBtn);
 
-    navContainer.textContent = '';
+  // ربط حدث الضغط لفتح نفس القائمة التي يفتحها زر الهيدر
+  catBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
 
-    if (homeItem) navContainer.appendChild(homeItem);
-    navContainer.appendChild(categoriesItem);
-    if (userItem) navContainer.appendChild(userItem);
-    if (searchItem) navContainer.appendChild(searchItem);
-    if (cartItem) navContainer.appendChild(cartItem);
+    const drawer = document.querySelector('.mm-ocd.ocd-categs, .mm-ocd');
+    const wasOpen = drawer?.classList.contains('mm-ocd--open');
 
-    if (navContainer.classList.contains('4')) {
-      navContainer.classList.replace('4', '5');
+    const headerMenuTrigger =
+      document.querySelector('.store-header .header-menu-icon') ||
+      document.querySelector('.store-header a[href="#mobile-menu"], .store-header .mburger');
+
+    if (headerMenuTrigger) {
+      headerMenuTrigger.click();
     }
-  };
+
+    // Fallback في حال لم يفتح الثيم القائمة تلقائياً
+    if (!wasOpen) {
+      setTimeout(() => {
+        if (drawer && !drawer.classList.contains('mm-ocd--open')) {
+          drawer.classList.add('mm-ocd--open');
+          document.body.classList.add('mm-ocd-opened', 'menu-opened');
+        }
+      }, 50);
+    }
+  });
+
+  navContainer.textContent = '';
+
+  if (homeItem) navContainer.appendChild(homeItem);
+  navContainer.appendChild(categoriesItem);
+  if (userItem) navContainer.appendChild(userItem);
+  if (searchItem) navContainer.appendChild(searchItem);
+  if (cartItem) navContainer.appendChild(cartItem);
+
+  if (navContainer.classList.contains('4')) {
+    navContainer.classList.replace('4', '5');
+  }
+};
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
   const loadExternalScripts = () => {
     const container = document.body || document.head;
@@ -3505,8 +3544,6 @@ document.head.appendChild(cssOnly);
     init();
   }
 })();
-
-
 
 
 
