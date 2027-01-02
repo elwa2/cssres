@@ -1,3 +1,22 @@
+/* ================== JS ================== */
+var script = document.createElement('script');
+script.src = 'https://raw.githack.com/11/cssres/main/sdmksa1.js';
+script.type = 'text/javascript';
+document.head.appendChild(script);
+
+/* --------------------------------------- */
+
+/* ===== CSS من داخل الجافا فقط ===== */
+var cssOnly = document.createElement('style');
+cssOnly.type = 'text/css';
+cssOnly.textContent = '@import url("https://raw.githack.com/elwa2/cssres/main/sdmksa1.css");';
+document.head.appendChild(cssOnly);
+
+
+
+
+
+
  
 
 
