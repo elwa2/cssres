@@ -2,11 +2,6 @@
 
 
 
-
- 
-
-
-
 ;(() => {
   const NAVBAR_STYLE_ID = 'sdm-magic-navbar-style';
   const SEARCH_SLOT_STYLE_ID = 'sdm-searshhome-slot-style';
