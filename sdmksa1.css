@@ -1933,3 +1933,11 @@ header.store-header .s-user-menu-toggler.opened .s-user-menu-dropdown {
 #mobile-nav .s-cart-summary-count {
     font-weight: 900 !important;
 }
+
+
+
+button#sdmAccountBtn {
+    display: none !important;
+    visibility: none !important;
+    opacity: 0;
+}
