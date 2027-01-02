@@ -1824,11 +1824,7 @@ body.hide-user-header #app header.store-header #mainnav .header-innerLeft salla-
         height: 56px !important;
         max-height: 56px !important;
         transform: scale(1.24) !important;
-    }button#sdmAccountBtn {
-    display: none !important;
-    visibility: none !important;
-    opacity: 0;
-}
+    }
 }
 
 @media (min-width: 640px) {
@@ -1938,5 +1934,11 @@ header.store-header .s-user-menu-toggler.opened .s-user-menu-dropdown {
     font-weight: 900 !important;
 }
 
+@media (max-width: 1024px) {
 
 
+button#sdmAccountBtn {
+    display: none !important;
+    visibility: none !important;
+    opacity: 0;
+}}
